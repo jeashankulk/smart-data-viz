@@ -1,0 +1,10 @@
+{
+  "filename": "current_dataset.csv",
+  "original_name": "Motor_Vehicle_Collisions_-_Crashes_20250818.csv",
+  "upload_date": "2025-09-20T03:03:29.087472",
+  "shape": [
+    2198310,
+    29
+  ],
+  "source": "upload"
+}
